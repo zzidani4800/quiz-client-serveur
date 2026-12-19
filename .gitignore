@@ -13,3 +13,4 @@ out/
 
 # Données sauvegardées par le serveur (à ne pas partager)
 *.dat
+*.ser
