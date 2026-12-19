@@ -1,0 +1,15 @@
+# Fichiers compilés
+*.class
+bin/
+out/
+
+# Fichiers propres à l'IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Données sauvegardées par le serveur (à ne pas partager)
+*.dat
